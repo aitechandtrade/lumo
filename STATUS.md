@@ -6,7 +6,7 @@ Workflow: complete a task → update this file → next task (so progress surviv
 ## 🏷️ Brand decision (2027-01-01, user-chosen)
 - **Project name: `Lumo`** (user picked from name options; previous name "AI Study Twin")
 - **Tagline: "Your AI study twin."** — the twin concept survives as the descriptor
-- **Repo: `https://github.com/aitechandtrade/lumo.git`** (remote configured; user must create this repo — NOT ai-study-twin)
+- **Repo: `https://github.com/aitechandtrade/lumo`** — ✅ created by user & pushed (verified live via raw README)
 - Rename applied to 19 files (README, index.html title/meta, landing/dashboard/quiz/explain/study pages, sidebar logo, toasts, backend APP_NAME/title/logs, docs headers, Dockerfile comments, favicon→"L", package.json→`lumo-frontend`); verified: `tsc` clean, backend compiles, browser shows `Lumo | Personalized Learning Assistant`, 0 console errors, zero case-insensitive "study twin" leftovers except the README tagline
 - **Elevator pitch & thumbnail** (for demo video) — see sections at bottom
 
@@ -54,9 +54,9 @@ Workflow: complete a task → update this file → next task (so progress surviv
 ### 5. Browser verification (all 0 console errors)
 - [x] `/explain` chips + click end-to-end · Study timer · Exams badges/countdown · Dashboard View Topics + delete · Landing renders "Lumo"
 
-### 6. Git — local repo complete, remote ready
-- [x] `git init` (identity `aitechandtrade <aitechandtrade@gmail.com>`); commits: `35b6468` initial (76 files), `8fb0eb7` timer fix, `d08d367` status, + rename commit (see `git log`)
-- [x] Remote `origin` = `https://github.com/aitechandtrade/lumo.git`
+### 6. Git — local repo complete, **PUSHED TO GITHUB**
+- [x] `git init` (identity `aitechandtrade <aitechandtrade@gmail.com>`); commits: `35b6468` initial (76 files), `8fb0eb7` timer fix, `d08d367` status, `98e6cdf` Lumo rebrand, + README footer fix
+- [x] **Pushed**: `origin/master` = local `master`, tracking set, verified live at https://github.com/aitechandtrade/lumo
 - [x] Creds: no token env vars, no stored GitHub creds, GCM present (`credential.helper=manager`) → push triggers browser login
 
 ### 7. Environment
@@ -67,14 +67,15 @@ Workflow: complete a task → update this file → next task (so progress surviv
 
 ## 🚧 IN PROGRESS — WAITING ON YOU
 
-- [ ] **Create the GitHub repo named `lumo`** (public, empty — no README/.gitignore): `github.com/new?name=lumo`. A pre-filled tab was opened earlier but pointed at `ai-study-twin` — open a fresh one or change the name to **lumo**. App browser is NOT signed into GitHub (shows login page), so either sign in there or use your own browser. Then say **"done"** → I run `git push -u origin master` → GCM browser auth prompt → approve → live.
+- [x] **GitHub push — DONE (2027-01-01)**: repo `https://github.com/aitechandtrade/lumo` created by user, pushed via GCM (no prompt needed, creds cached). Verified live: raw README served from `raw.githubusercontent.com/.../master/README.md`. Branch `master` tracks `origin/master`, tree clean. Commits: `35b6468` → `8fb0eb7` → `d08d367` → `98e6cdf` (Lumo rebrand) → README footer fix
+- [ ] **Team name** — user input needed (README footer still says `[Your Team Name]`)
 
 ## ❌ NOT done (submission requirements)
-1. **GitHub push** — waiting on repo creation above
-2. **Demo video (2–5 min)** — not recorded; script at `docs/DEMO_SCRIPT.md` (now Lumo-branded); needs screen recorder
-3. **Team name** — not chosen
+1. ~~GitHub push~~ ✅ DONE — https://github.com/aitechandtrade/lumo
+2. **Demo video (2–5 min)** — not recorded; script at `docs/DEMO_SCRIPT.md` (Lumo-branded); needs screen recorder
+3. **Team name** — not chosen (README placeholder + submission field)
 4. **Live deployment** — assets ready (`DEPLOYMENT.md`); needs hosting account
-5. **Submission checklist** — team name + GitHub URL + video URL blank
+5. **Submission checklist** — team name + video URL still blank (repo URL known: https://github.com/aitechandtrade/lumo)
 
 ## ⚠️ Deferred (minor)
 - 504 kB bundle (>500 kB warning) — could `React.lazy`

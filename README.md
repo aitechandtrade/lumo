@@ -85,7 +85,7 @@ App runs at `http://127.0.0.1:5173` (proxies `/api` to backend)
 ## Project Structure
 
 ```
-ai-study-twin/
+lumo/
 ├── backend/
 │   ├── app/
 │   │   ├── api/           # REST endpoints (auth, learning-style, documents, study-plans, questions, explanations, progress)
@@ -168,5 +168,5 @@ MIT — Built for Teens in AI Global Challenge 2027.
 ---
 
 **Team:** [Your Team Name]  
-**Repo:** https://github.com/your-username/ai-study-twin  
+**Repo:** https://github.com/aitechandtrade/lumo  
 **Demo Video:** [Link to 2–5 min video]
