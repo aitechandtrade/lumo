@@ -192,7 +192,7 @@ export function StudySession() {
     setCurrentResource(index);
   };
 
-  const sessionDuration = Math.floor((now - sessionStartTime) / 1000 / 60);
+  const sessionDuration = Math.floor((now - sessionStartTime) / 1000);
 
   if (!plan) {
     return (
