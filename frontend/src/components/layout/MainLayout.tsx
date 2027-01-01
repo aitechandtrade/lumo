@@ -54,7 +54,7 @@ export function MainLayout() {
             <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-primary-600 to-accent-600">
               <Brain className="h-6 w-6 text-white" />
             </div>
-            <span className="text-xl font-bold text-slate-900 dark:text-white">Study Twin</span>
+            <span className="text-xl font-bold text-slate-900 dark:text-white">Lumo</span>
           </div>
 
           {/* Navigation */}
@@ -162,7 +162,7 @@ export function MainLayout() {
             >
               <Menu className="h-6 w-6" />
             </button>
-            <span className="text-lg font-bold text-slate-900 dark:text-white">Study Twin</span>
+            <span className="text-lg font-bold text-slate-900 dark:text-white">Lumo</span>
             <div className="w-10" />
           </div>
         </header>

@@ -394,7 +394,7 @@ export function StudySession() {
                         {isGeneratingQuestion ? 'Generating your next question...' : 'No questions available'}
                       </h3>
                       <p className="text-slate-600 dark:text-slate-400">
-                        {isGeneratingQuestion ? 'Your Study Twin is crafting a personalized question' : 'Try generating a practice exam instead'}
+                        {isGeneratingQuestion ? 'Your Lumo is crafting a personalized question' : 'Try generating a practice exam instead'}
                       </p>
                       {!isGeneratingQuestion && (
                         <Button onClick={() => navigate(`/exams?plan=${plan?.id || planId}`)} className="gap-2">
@@ -430,7 +430,7 @@ export function StudySession() {
         isOpen={showDifficultyModal}
         onClose={() => setShowDifficultyModal(false)}
         title="Adapt Difficulty?"
-        description="Your Study Twin suggests adjusting the next question based on your performance"
+        description="Your Lumo suggests adjusting the next question based on your performance"
         size="sm"
       >
         <div className="space-y-3">

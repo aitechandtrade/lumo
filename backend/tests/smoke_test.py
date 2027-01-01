@@ -1,4 +1,4 @@
-"""End-to-end smoke test for the AI Study Twin API.
+"""End-to-end smoke test for the Lumo API.
 
 Run with: python tests/smoke_test.py  (server must be running on :8000)
 Works without an OpenAI key thanks to built-in offline fallbacks.

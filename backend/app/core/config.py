@@ -5,7 +5,7 @@ from pydantic import Field
 
 class Settings(BaseSettings):
     # App
-    APP_NAME: str = "AI Study Twin"
+    APP_NAME: str = "Lumo"
     APP_VERSION: str = "0.1.0"
     DEBUG: bool = True
     

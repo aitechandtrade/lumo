@@ -1,4 +1,4 @@
-# Demo Script — AI Study Twin (2–3 minutes)
+# Demo Script — Lumo (2–3 minutes)
 
 ## Goal
 Show the complete user journey from "I don't know how I learn" to "I have a personalized AI tutor that helps me master my course material."
@@ -13,12 +13,12 @@ Show the complete user journey from "I don't know how I learn" to "I have a pers
 
 ## 1. Learning Style Discovery (45 seconds)
 
-**Narrator:** "First, AI Study Twin discovers how YOU learn. This isn't a personality test — it's a cognitive assessment based on VARK modalities and learning science research."
+**Narrator:** "First, Lumo discovers how YOU learn. This isn't a personality test — it's a cognitive assessment based on VARK modalities and learning science research."
 
 **Actions:**
 1. Click **Start Free Demo** → lands on quiz
 2. Answer 12 questions (show 3-4 quickly: "I learn best from diagrams", "Analogies help me", "I need the big picture first")
-3. Click **Get My Study Twin**
+3. Click **Get My Lumo**
 4. **Result reveals:** "Meet your 👁️ Visual Twin" / "👂 Auditory Twin" / "📖 Reading Twin" / "🤲 Kinesthetic Twin"
    - Shows primary modality, explanation style, working memory, attention span
    - "Your personalized AI tutor that adapts to how YOU learn"
@@ -33,7 +33,7 @@ Show the complete user journey from "I don't know how I learn" to "I have a pers
 
 **Actions:**
 1. Dashboard appears → **Upload Document** → **Try the sample Biology 101 syllabus**
-2. Toast: "Syllabus uploaded! Your Study Twin is reading it..." → "Topics extracted! 9 topics mapped 📚"
+2. Toast: "Syllabus uploaded! Your Lumo is reading it..." → "Topics extracted! 9 topics mapped 📚"
 3. Click **Documents** tab → shows processed syllabus with 9 topics extracted
 4. Click **Generate My Study Plan** (10 hrs/week)
 
@@ -94,7 +94,7 @@ Show the complete user journey from "I don't know how I learn" to "I have a pers
 
 ## 6. Concept Explorer (20 seconds)
 
-**Narrator:** "Stuck on a concept at 11 PM? Ask your Study Twin anything."
+**Narrator:** "Stuck on a concept at 11 PM? Ask your Lumo anything."
 
 **Actions:**
 1. Navigate to **Concept Explorer**
@@ -126,7 +126,7 @@ Show the complete user journey from "I don't know how I learn" to "I have a pers
 
 ## Closing (15 seconds)
 
-**Narrator:** "AI Study Twin — your curriculum, your cognitive style, your results. Built for the Teens in AI Global Challenge 2027 Education Track. Works completely offline, production-ready patterns, real learning science."
+**Narrator:** "Lumo — your curriculum, your cognitive style, your results. Built for the Teens in AI Global Challenge 2027 Education Track. Works completely offline, production-ready patterns, real learning science."
 
 **Show on screen:**
 - GitHub repo URL

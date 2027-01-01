@@ -81,7 +81,7 @@ export function ExplainPage() {
     
     if (navigator.share) {
       navigator.share({
-        title: `Study Twin: ${explanation.concept}`,
+        title: `Lumo: ${explanation.concept}`,
         text: shareText,
       }).catch(() => {});
     } else {
@@ -378,10 +378,10 @@ export function ExplainPage() {
                 <div className="w-24 h-24 mx-auto rounded-2xl bg-gradient-to-br from-primary-600 to-accent-600 flex items-center justify-center">
                   <Target className="h-12 w-12 text-white" />
                 </div>
-                <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Ask Your Study Twin Anything</h2>
+                <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Ask Your Lumo Anything</h2>
                 <p className="text-slate-600 dark:text-slate-400">
                   Type any concept above and get a personalized explanation tailored to your learning style. 
-                  Your Study Twin adapts analogies, structure, and depth to how YOU think.
+                  Your Lumo adapts analogies, structure, and depth to how YOU think.
                 </p>
                 <div className="grid grid-cols-2 gap-4 pt-4">
                   <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 text-left">

@@ -64,7 +64,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser({ id: data.user_id, is_demo: data.is_demo });
 
       toast.dismiss(loadingToast);
-      toast.success('Welcome to AI Study Twin! 🎓');
+      toast.success('Welcome to Lumo! 🎓');
     } catch (error: any) {
       toast.dismiss(loadingToast);
       toast.error(error.message || 'Failed to create demo account');

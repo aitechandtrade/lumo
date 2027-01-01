@@ -1,4 +1,4 @@
-# AI Study Twin — Backend Dockerfile (works on Fly.io, Railway, Render alternatives, Heroku, or any Docker host)
+# Lumo — Backend Dockerfile (works on Fly.io, Railway, Render alternatives, Heroku, or any Docker host)
 FROM python:3.12-slim
 
 WORKDIR /app

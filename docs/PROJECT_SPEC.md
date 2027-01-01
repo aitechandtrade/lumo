@@ -1,4 +1,4 @@
-# AI Study Twin — Project Specification
+# Lumo — Project Specification
 
 ## Elevator Pitch
 > "Every student deserves a tutor who knows *how they think*. Upload your syllabus, take a 2-minute learning-style quiz, and get an AI twin that generates your study plan, explains concepts in your language, creates practice exams, and adapts in real-time — like having a personal TA who never sleeps."
@@ -245,7 +245,7 @@ Rules:
 - Submit → `POST /api/learning-style/assess` → redirect to dashboard
 
 ### 3. Dashboard (The "Twin" Reveal)
-- **Hero**: "Meet your Study Twin" — animated avatar showing learning style
+- **Hero**: "Meet your Lumo" — animated avatar showing learning style
 - **Study Plan**: Week-by-week cards, drag-drop to reschedule
 - **Progress Ring**: Mastery % per topic, streak, hours studied
 - **Quick Actions**: "Generate Practice Exam", "Explain a Concept", "Today's Session"
@@ -264,7 +264,7 @@ Rules:
 ### 6. Concept Explainer (Viral Feature)
 - Search any concept from syllabus → "Explain like I'm a [visual/kinesthetic/etc] learner"
 - Side-by-side: Standard explanation vs. Your Twin's explanation
-- Shareable link: "See how MY Study Twin explains photosynthesis"
+- Shareable link: "See how MY Lumo explains photosynthesis"
 
 ## Tech Stack
 
@@ -284,12 +284,12 @@ Rules:
 
 1. **Landing** (10s): "Every student studies differently. Most tools ignore this." → Click "Try Free"
 2. **Quiz** (30s): Speed through 12 questions → "Visual + analogy + big-picture learner"
-3. **Dashboard Reveal** (20s): "This is YOUR study twin. See the plan?" → Show personalized week plan
+3. **Dashboard Reveal** (20s): "This is YOUR Lumo. See the plan?" → Show personalized week plan
 4. **Upload Syllabus** (20s): Drag-drop PDF → "Processing..." (fake 2s loader) → Topics extracted
 5. **Study Session** (40s): Click "Today's Session" → Show resource matched to visual style → Answer question → Show personalized explanation vs generic
 6. **Exam Simulator** (30s): "Generate Practice Exam" → 10 questions → Submit → Instant personalized review
 7. **Concept Explainer** (20s): Search "photosynthesis" → Side-by-side comparison → "Share this"
-8. **Close** (10s): "AI Study Twin. Your curriculum. Your cognitive style. Your results."
+8. **Close** (10s): "Lumo. Your curriculum. Your cognitive style. Your results."
 
 ## Success Metrics (for Devpost)
 
@@ -351,7 +351,7 @@ ai-study-twin/
 3. **API endpoints** → All routes with validation
 4. **Frontend scaffold** → Vite + React + TS + Tailwind + Router
 5. **Demo auth + Quiz page** → Instant login, 12-question quiz
-6. **Dashboard** → Study twin reveal, plan visualization
+6. **Dashboard** → Lumo reveal, plan visualization
 7. **Study Session** → Resource + adaptive Q&A loop
 8. **Exam Simulator** → Full exam generation + personalized review
 9. **Concept Explainer** → Search + side-by-side comparison

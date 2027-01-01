@@ -1,4 +1,4 @@
-# API Documentation — AI Study Twin
+# API Documentation — Lumo
 
 Base URL: `http://localhost:8000/api`  
 All endpoints require `Authorization: Bearer <token>` except `/auth/demo-login`.

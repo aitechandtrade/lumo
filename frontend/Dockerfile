@@ -1,4 +1,4 @@
-# AI Study Twin — Frontend Dockerfile (nginx serving the Vite build, proxying /api to the backend)
+# Lumo — Frontend Dockerfile (nginx serving the Vite build, proxying /api to the backend)
 FROM node:20-alpine AS build
 WORKDIR /app
 COPY frontend/package.json frontend/package-lock.json ./

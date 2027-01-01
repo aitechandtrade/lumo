@@ -1,10 +1,10 @@
-# AI Study Twin — Personalized AI Study Assistant
+# Lumo — Personalized AI Study Assistant
 
-**Teens in AI Global Challenge 2027 — Education Track Submission**
+**Your AI study twin.** *Teens in AI Global Challenge 2027 — Education Track Submission*
 
 ## Project Overview
 
-AI Study Twin is an intelligent study assistant that adapts to each student's unique learning style. By combining a 12-question cognitive assessment (VARK + thinking preferences) with syllabus document processing, it creates a personalized "Study Twin" that generates adaptive study plans, practice questions, and concept explanations — all tuned to how *you* learn best.
+Lumo is an intelligent study assistant that adapts to each student's unique learning style. By combining a 12-question cognitive assessment (VARK + thinking preferences) with syllabus document processing, it builds your personal **study twin** — an AI companion that generates adaptive study plans, practice questions, and concept explanations, all tuned to how *you* learn best.
 
 ### Key Features
 

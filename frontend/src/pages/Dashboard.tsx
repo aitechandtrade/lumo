@@ -105,7 +105,7 @@ export function Dashboard() {
   const uploadAndTrack = async (file: File) => {
     const res = await documentsApi.upload(file);
     const docId = res.data.id;
-    toast.success('Syllabus uploaded! Your Study Twin is reading it...');
+    toast.success('Syllabus uploaded! Your Lumo is reading it...');
 
     // Process synchronously on the server, then surface the result
     const statusRes = await documentsApi.process(docId);
@@ -161,7 +161,7 @@ export function Dashboard() {
             <Brain className="h-12 w-12 text-white" />
           </div>
           <h1 className="text-3xl font-bold text-slate-900 dark:text-white">
-            Meet Your Study Twin
+            Meet Your Lumo
           </h1>
           <p className="text-slate-600 dark:text-slate-400 text-lg">
             First, let's discover how YOU learn best. Takes 2 minutes.
@@ -177,7 +177,7 @@ export function Dashboard() {
 
   return (
     <div className="space-y-6">
-      {/* Hero Section - Study Twin Reveal */}
+      {/* Hero Section - Lumo Reveal */}
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -190,7 +190,7 @@ export function Dashboard() {
           <div className="flex-1 max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
               <span className="px-3 py-1 rounded-full bg-white/20 text-sm font-medium backdrop-blur">
-                <Sparkles className="h-3 w-3 inline mr-1" /> Your Study Twin is Ready
+                <Sparkles className="h-3 w-3 inline mr-1" /> Your Lumo is Ready
               </span>
             </div>
             <h1 className="text-4xl lg:text-5xl font-bold tracking-tight mb-4">
@@ -416,7 +416,7 @@ export function Dashboard() {
                     <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Upload Your Syllabus</h2>
                     <p className="text-slate-600 dark:text-slate-400">
                       Drag & drop a PDF syllabus, textbook chapter, or course outline. 
-                      Your Study Twin will extract topics and generate a personalized plan.
+                      Your Lumo will extract topics and generate a personalized plan.
                     </p>
                     <Button onClick={() => setShowUploadModal(true)} size="lg" className="gap-2 w-full">
                       <Upload className="h-5 w-5" />

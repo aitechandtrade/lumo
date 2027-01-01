@@ -16,13 +16,13 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await init_db()
-    logger.info("AI Study Twin API started")
+    logger.info("Lumo API started")
     yield
-    logger.info("AI Study Twin API stopped")
+    logger.info("Lumo API stopped")
 
 
 app = FastAPI(
-    title="AI Study Twin API",
+    title="Lumo API",
     description="Personalized AI-powered study assistant that adapts to your learning style",
     version=settings.APP_VERSION,
     lifespan=lifespan,
@@ -56,7 +56,7 @@ async def root():
     return {
         "name": settings.APP_NAME,
         "version": settings.APP_VERSION,
-        "description": "Your personalized AI study twin",
+        "description": "Your personalized Lumo",
         "docs": "/docs",
         "health": "/health",
     }

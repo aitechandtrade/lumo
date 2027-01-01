@@ -73,7 +73,7 @@ export function LandingPage() {
               <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-primary-600 to-accent-600">
                 <Brain className="h-5 w-5 text-white" />
               </div>
-              <span className="text-xl font-bold text-slate-900 dark:text-white">Study Twin</span>
+              <span className="text-xl font-bold text-slate-900 dark:text-white">Lumo</span>
             </div>
             <div className="flex items-center gap-4">
               <Button onClick={login} size="lg" className="gap-2">
@@ -267,7 +267,7 @@ export function LandingPage() {
             className="rounded-3xl bg-gradient-to-br from-primary-600 via-primary-700 to-accent-700 p-10 lg:p-16"
           >
             <h2 className="text-4xl lg:text-5xl font-bold text-white mb-4">
-              Ready to Meet Your Study Twin?
+              Ready to Meet Your Lumo?
             </h2>
             <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
               Join thousands of students who study smarter, not harder. 

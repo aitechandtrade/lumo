@@ -131,7 +131,7 @@ export function LearningStyleQuiz() {
     try {
       const response = await learningStyleApi.assess(answers);
       updateProfile(response.data);
-      toast.success('Your Study Twin is ready! 🧠');
+      toast.success('Your Lumo is ready! 🧠');
       navigate('/dashboard');
     } catch (error: any) {
       toast.error(error.message || 'Failed to save profile');
@@ -164,7 +164,7 @@ export function LearningStyleQuiz() {
             <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-primary-600 to-accent-600 flex items-center justify-center">
               <Brain className="h-7 w-7 text-white" />
             </div>
-            <span className="text-2xl font-bold text-slate-900 dark:text-white">Study Twin</span>
+            <span className="text-2xl font-bold text-slate-900 dark:text-white">Lumo</span>
           </div>
           <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-2">
             Discover Your Learning DNA
@@ -286,7 +286,7 @@ export function LearningStyleQuiz() {
             size="lg"
             className="gap-2 flex-1 justify-center max-w-xs mx-auto"
           >
-            {isLastQuestion ? 'Get My Study Twin' : 'Continue'}
+            {isLastQuestion ? 'Get My Lumo' : 'Continue'}
             {!isLastQuestion && <ChevronRight className="h-4 w-4" />}
           </Button>
         </div>
