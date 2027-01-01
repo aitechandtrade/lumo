@@ -63,6 +63,7 @@ Backend:
 ### 6. Git — local repo COMPLETE
 - [x] `git init` at `C:\Abdul-Home-ChatArtifacts\ai-study-twin`; identity `aitechandtrade <aitechandtrade@gmail.com>` (global config)
 - [x] **Initial commit `35b6468`**: 76 files, 16,657 insertions, clean tree, no secrets/DB/node_modules staged (.gitignore verified)
+- [x] **Follow-up commit `8fb0eb7`**: session timer fix (mm:ss) + spot-check verification results; tree clean after
 - [x] Remote `origin` = `https://github.com/aitechandtrade/ai-study-twin.git` configured; username verified to exist (24 repos)
 - [x] Credentials probe: NO token env vars, NO stored GitHub creds (`cmdkey /list:github.com` → NONE), GCM present (`credential.helper=manager`) → push will trigger browser login
 
