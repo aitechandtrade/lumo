@@ -167,6 +167,6 @@ MIT — Built for Teens in AI Global Challenge 2027.
 
 ---
 
-**Team:** [Your Team Name]  
+**Team:** AIS — Abdullah Imtiaz Shaikh (solo)  
 **Repo:** https://github.com/aitechandtrade/lumo  
 **Demo Video:** [Link to 2–5 min video]

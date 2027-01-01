@@ -68,14 +68,14 @@ Workflow: complete a task → update this file → next task (so progress surviv
 ## 🚧 IN PROGRESS — WAITING ON YOU
 
 - [x] **GitHub push — DONE (2027-01-01)**: repo `https://github.com/aitechandtrade/lumo` created by user, pushed via GCM (no prompt needed, creds cached). Verified live: raw README served from `raw.githubusercontent.com/.../master/README.md`. Branch `master` tracks `origin/master`, tree clean. Commits: `35b6468` → `8fb0eb7` → `d08d367` → `98e6cdf` (Lumo rebrand) → README footer fix
-- [ ] **Team name** — user input needed (README footer still says `[Your Team Name]`)
+- [x] **Team name — CHOSEN (2027-01-01): `AIS`** (Abdullah Imtiaz Shaikh, solo participant). Written into README footer: "AIS — Abdullah Imtiaz Shaikh (solo)"
 
 ## ❌ NOT done (submission requirements)
 1. ~~GitHub push~~ ✅ DONE — https://github.com/aitechandtrade/lumo
 2. **Demo video (2–5 min)** — not recorded; script at `docs/DEMO_SCRIPT.md` (Lumo-branded); needs screen recorder
-3. **Team name** — not chosen (README placeholder + submission field)
+3. ~~Team name~~ ✅ DONE — **AIS** (use this in the submission form)
 4. **Live deployment** — assets ready (`DEPLOYMENT.md`); needs hosting account
-5. **Submission checklist** — team name + video URL still blank (repo URL known: https://github.com/aitechandtrade/lumo)
+5. **Submission checklist** — filled so far: team name = **AIS**, repo = https://github.com/aitechandtrade/lumo; still blank: video URL
 
 ## ⚠️ Deferred (minor)
 - 504 kB bundle (>500 kB warning) — could `React.lazy`

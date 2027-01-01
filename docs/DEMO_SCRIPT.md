@@ -131,7 +131,7 @@ Show the complete user journey from "I don't know how I learn" to "I have a pers
 **Show on screen:**
 - GitHub repo URL
 - Demo video link
-- Team name
+- Team name: **AIS** (Abdullah Imtiaz Shaikh — solo)
 
 ---
 
@@ -176,5 +176,5 @@ Show the complete user journey from "I don't know how I learn" to "I have a pers
 - [ ] Working demo (local or deployed)
 - [ ] 2–5 minute demo video (MP4)
 - [ ] Devpost/Challenge submission form complete
-- [ ] Team name registered
+- [x] Team name registered — **AIS**
 - [ ] All required fields: Project title, description, tech stack, repo URL, video URL
